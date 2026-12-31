@@ -1,7 +1,8 @@
 ---
 import { getCollection } from "astro:content";
+import ContactBlock from "../components/ContactBlock.astro";
 import Base from "../layouts/Base.astro";
-import { CONTACTS, DOCUMENTS, SITE } from "../config";
+import { DOCUMENTS, SITE } from "../config";
 
 const entries = await getCollection("docs");
 const documents = DOCUMENTS.map((doc) => {
@@ -10,7 +11,7 @@ const documents = DOCUMENTS.map((doc) => {
   return { ...doc, title: entry.data.title, updated: entry.data.updated };
 });
 const description =
-  "Terms of Service and Privacy Policy for CD-AI, Chapman Digital's AI workspace at chapmandigital.ai, including Triavera AI.";
+  "Terms, privacy, acceptable use, cookie, subprocessor, and accessibility documents for CD-AI, Chapman Digital's AI workspace at chapmandigital.ai.";
 ---
 
 <Base title={SITE.name} description={description} type="CollectionPage">
@@ -19,7 +20,7 @@ const description =
       <p class="eyebrow">Chapman Digital / CD-AI</p>
       <h1>CD-AI <span>legal.</span></h1>
       <p class="hero__lead">
-        The terms and privacy policy for <a href={SITE.app}>CD-AI</a>, our AI workspace, and the models on it,
+        The terms, privacy policy, and related policies for <a href={SITE.app}>CD-AI</a>, our AI workspace, and the models on it,
         including Triavera AI.
       </p>
     </div>
@@ -42,11 +43,7 @@ const description =
 
     <section class="contact" aria-labelledby="contact-title">
       <h2 id="contact-title">Questions about these documents?</h2>
-      <ul>
-        {CONTACTS.map((c) => (
-          <li><span>{c.label}</span> <a href={`mailto:${c.email}`}>{c.email}</a></li>
-        ))}
-      </ul>
+      <ContactBlock />
       <p class="muted">
         Looking for policies for the Chapman Digital company website? See <a href={SITE.companyLegal}>Chapman Digital Legal &amp; Policies</a>.
       </p>

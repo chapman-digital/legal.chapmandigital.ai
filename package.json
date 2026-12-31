@@ -3,7 +3,7 @@
   "type": "module",
   "version": "1.0.0",
   "private": true,
-  "description": "CD-AI legal documents (Terms of Service and Privacy Policy) served at legal.chapmandigital.ai",
+  "description": "CD-AI legal documents (terms, privacy, and related policies) served at legal.chapmandigital.ai",
   "scripts": {
     "dev": "astro dev",
     "build": "astro build",

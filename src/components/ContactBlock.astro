@@ -1,0 +1,19 @@
+---
+// The single contact block for the whole site. Edit the details in src/config.ts.
+import { CONTACTS, SITE } from "../config";
+---
+
+<div class="contact-block">
+  <p>
+    <strong>{SITE.legalName}</strong>
+    {SITE.address.map((line) => <><br />{line}</>)}
+  </p>
+  <ul>
+    <li><span>Application</span> <a href={SITE.app}>{SITE.app}</a></li>
+    <li><span>Company website</span> <a href={SITE.company}>{SITE.company}</a></li>
+    {CONTACTS.map((c) => (
+      <li><span>{c.label}</span> <a href={`mailto:${c.email}`}>{c.email}</a>{c.note && ` ${c.note}`}</li>
+    ))}
+    <li><span>Phone</span> <a href={SITE.phone.href}>{SITE.phone.label}</a></li>
+  </ul>
+</div>
