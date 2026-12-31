@@ -1,21 +1,42 @@
 ---
 title: "CD-AI Privacy Policy"
 description: "How Chapman Digital handles personal information in CD-AI, including accounts, chats, uploaded files, and workspaces."
-updated: "Last updated November 16, 2026. This version takes effect November 16, 2026."
+updated: "Last updated December 31, 2026. Effective December 11, 2026."
 ---
+
+{/* TODO: Counsel should review this document before publishing. This draft is not legal advice. */}
 
 **Chapman Digital LLC**  
 **Originally Effective: October 27, 2026**  
-**Last Updated: November 16, 2026**  
-**This Version Takes Effect: November 16, 2026**
+**Effective December 11, 2026**  
+**Last Updated: December 31, 2026**
 
-This version of the policy takes effect on November 16, 2026, replacing the version effective October 27, 2026. Chapman Digital will use content for its own model training, as described in Section 2, only on content submitted on or after December 11, 2026.
+{/* DATE CONFLICT: Commit 573ab07 (November 16, 2026) moved the effective date up to November 16, but on December 31 the
+    live page still showed "December 11, 2026". This draft uses December 11, as requested. Confirm before publishing. */}
+
+This policy took effect on December 11, 2026, replacing the version effective October 27, 2026. The changes made on December 31, 2026 take effect on [CONFIRM: effective date, after any required notice]. The [version history](#version-history) lists them. Chapman Digital will use content for its own model training, as described in Section 2, only on content submitted on or after December 11, 2026.
 
 Chapman Digital LLC ("Chapman Digital," "we," "us," or "our") operates CD-AI at [https://chapmandigital.ai](https://chapmandigital.ai). Our company website is [https://chapmandigital.com](https://chapmandigital.com).
 
 CD-AI is intended exclusively for individuals age 18 or older. This policy describes how we handle personal information in connection with CD-AI, including its accounts, chats, uploaded files, and workspaces.
 
 This policy covers CD-AI, including custom models we offer on it, such as Triavera AI. It does not describe the separate collection practices of our company website unless expressly stated. Your use of CD-AI is also governed by the [CD-AI Terms of Service](/terms/).
+
+CD-AI is not offered to people in the European Economic Area (EEA) or the United Kingdom. See [Where CD-AI is available](#where-cd-ai-is-available).
+
+## Notice at Collection
+
+This table summarizes what we collect, why, and how long we keep it. The numbered sections below give the details.
+
+| Category | Why we use it | Sold or shared for advertising? | How long we keep it |
+| --- | --- | --- | --- |
+| **Account and sign-in information:** name, email address, password (stored as a salted hash) | Create accounts, sign you in, and protect the platform | [CONFIRM: yes or no] | Until the account is deleted, then as described in Section 7 |
+| **Content:** prompts, chats, responses, files, extracted text, embeddings, memories, notes, channel messages, shared links, settings | Provide CD-AI, process requests through external AI services, and train and evaluate models (Section 2) | [CONFIRM: yes or no]. Replay and monitoring tools may be able to see content (Section 3) | Until you delete it or the account is deleted, then as described in Section 7 |
+| **Ratings, feedback, and usage:** ratings, model comparisons, token counts, models and tools used | Operate and understand the platform, and train and evaluate models (Section 2) | [CONFIRM: yes or no] | [CONFIRM: retention period] |
+| **Support and privacy requests:** what you send us | Respond to you and meet legal obligations | [CONFIRM: yes or no] | [CONFIRM: retention period] |
+| **Technical information and activity:** IP address, browser and device information, session identifiers, page and feature activity, errors, session replays | Keep CD-AI running, diagnose problems, analytics, and advertising measurement | Advertising pixels receive some of this information. [CONFIRM: whether this is a sale or sharing under state law] | See "Logs" in Section 7 |
+
+To opt out of sale, sharing, or targeted advertising, see [Do Not Sell or Share My Personal Information](/cookies/#do-not-sell-or-share). Section 8 explains your other rights.
 
 ## 1. Information we collect
 
@@ -69,9 +90,36 @@ CD-AI sends content to external AI services as needed to generate responses and 
 
 Some models on CD-AI are custom models we build on top of external AI services. For example, Triavera AI sends your prompt to several external AI services and uses an AI model to compare their answers and write a final response. When you use a custom model, your content may go to each external AI service it uses.
 
+The [Subprocessors page](/subprocessors/) describes the types of services we use.
+
 ### Our model training
 
+{/* ===== BEGIN TRAINING OPT-OUT LANGUAGE (Privacy Policy Section 2) =====
+    [DECISION NEEDED]: Should CD-AI offer an opt-out from Chapman Digital's own model training?
+    Change this section and Terms Section 8 together.
+
+    ALTERNATIVE A (live below): Keep the current language. No opt-out.
+
+    ALTERNATIVE B: Offer an opt-out. Do not publish B until the opt-out works. The application
+    has no setting for this yet, so it needs custom work or an email-only process. Replace the paragraph below with:
+
+    Chapman Digital may use your prompts, uploaded content, generated responses, ratings, and feedback to train,
+    fine-tune, and evaluate AI models, including custom models such as Triavera AI. This use applies only to content
+    submitted on or after December 11, 2026.
+
+    **You can opt out.** Turn off [CONFIRM: setting name] in Settings, or email
+    [privacy@chapmandigital.com](mailto:privacy@chapmandigital.com) from the address on your account. We will stop
+    using your content for our own model training within [CONFIRM: days] of your request. This covers content you
+    already submitted and content you submit later. You can keep using CD-AI if you opt out.
+
+    An opt-out has two limits. It does not remove what a model already learned from your content. It also does not
+    control external AI services, which may still train on submitted content as described below.
+
+    The "External provider training" paragraphs stay the same under A and B. */}
+
 Chapman Digital may use your prompts, uploaded content, generated responses, ratings, and feedback to train, fine-tune, and evaluate AI models, including custom models such as Triavera AI. This use applies only to content submitted on or after December 11, 2026. CD-AI does not currently offer an opt-out from this use. Do not submit content you do not want used this way.
+
+{/* ===== END TRAINING OPT-OUT LANGUAGE ===== */}
 
 ### External provider training
 
@@ -80,6 +128,8 @@ Some processing routes permit external AI providers to use submitted content for
 Provider permissions and retention practices vary. CD-AI does not offer a platform-wide guarantee that content is excluded from model training or retained for zero days.
 
 ## 3. Cookies, analytics, advertising, and session replay
+
+{/* ENGINEERING TODO: Session replay has no content masking configured. See the matching note in cookies.mdx. */}
 
 We use essential authentication cookies and browser storage, usage or product analytics, error-monitoring tools, advertising pixels or marketing trackers, and session-replay or screen-recording tools.
 
@@ -92,6 +142,8 @@ No content masking or exclusion has been configured for replay and monitoring to
 Whether advertising or analytics vendors can use information for their own purposes depends on the applicable tool, terms, and settings.
 
 Browser settings may limit some cookies or tracking, but they do not necessarily prevent every collection method.
+
+The [Cookie & Tracking Notice](/cookies/) lists each type of tool and explains Global Privacy Control, Do Not Track, and how to opt out of targeted advertising and sharing.
 
 ## 4. How we use information
 
@@ -123,7 +175,7 @@ When notifications are configured, information about chat activity, which can in
 
 ### AI and infrastructure services
 
-We disclose information to external AI services and the infrastructure or storage services involved in processing requests and operating CD-AI.
+We disclose information to external AI services and the infrastructure or storage services involved in processing requests and operating CD-AI. The [Subprocessors page](/subprocessors/) describes each type of service and what it receives.
 
 ### Analytics, monitoring, and advertising services
 
@@ -143,6 +195,19 @@ Our verified safeguards include HTTPS/TLS for data in transit, salted password h
 
 No method of transmission or storage can provide an absolute guarantee of security.
 
+### Security incidents and breach notification
+
+If we learn of a security incident that affects personal information, we will investigate it and take steps to contain it.
+
+If the law requires notice of a breach, we will notify affected people as soon as practicable and without unreasonable delay. For Massachusetts residents, we will follow Massachusetts General Laws chapter 93H. That includes notifying the Attorney General and the Office of Consumer Affairs and Business Regulation when required. Law enforcement may ask us to delay notice where the law allows it.
+
+{/* COUNSEL: M.G.L. c. 93H, s. 3 says the notice to Massachusetts residents must NOT describe the nature of the breach or
+    the number of residents affected, so this section does not promise those details. */}
+
+### Reporting a vulnerability
+
+If you find a security problem in CD-AI, email [security@chapmandigital.com](mailto:security@chapmandigital.com) [CONFIRM: mailbox exists]. Tell us what you found and how to reproduce it. Do not access other people's data, disrupt the service, or share the problem publicly before we have had a chance to fix it.
+
 ## 7. Retention and deletion
 
 ### Saved content
@@ -157,9 +222,30 @@ Deleting content does not remove what a model has already learned from it. Conte
 
 ### Logs
 
+{/* ENGINEERING TODO: Set retention periods for each log type and for backups, then fill in the days below. */}
+
 Retention varies by log type.
 
+- **Application, access, and security logs:** [CONFIRM: days]
+- **Error-monitoring records:** [CONFIRM: days]
+- **Analytics and advertising records:** [CONFIRM: days]
+- **Session replays:** [CONFIRM: days]
+
+### Account deletion
+
+{/* ENGINEERING TODO: Before publishing, verify that account deletion covers chats, shared links, uploaded files, memories, notes,
+    and feedback, and confirm which deletion steps users can take themselves. */}
+
+To delete your account, email [privacy@chapmandigital.com](mailto:privacy@chapmandigital.com) or [support@chapmandigital.com](mailto:support@chapmandigital.com). After we confirm the request is yours:
+
+1. We close the account and delete its saved content from our active systems within [CONFIRM: days].
+2. Copies in our backups are overwritten or deleted within [CONFIRM: days] after that.
+
+Messages you posted in channels, and copies other people made, may remain. [CONFIRM: what happens to channel messages when an account is deleted]
+
 ### Backups and external services
+
+We keep backups for [CONFIRM: days].
 
 Deleting content through CD-AI does not necessarily remove every copy retained in backups or by external services at the same time.
 
@@ -178,11 +264,59 @@ Depending on your state of residence, our processing practices, and the laws app
 
 Use the available in-application export and deletion controls or contact [privacy@chapmandigital.com](mailto:privacy@chapmandigital.com) to submit a privacy request. We may need to verify your identity or an authorized agent's authority for certain requests. We will respond within applicable legal deadlines.
 
+### How long we take
+
+We will respond within 45 days after we receive your request. If we need more time, we may extend that once by up to 45 more days. We will tell you about the extension and the reason within the first 45 days.
+
+Requests to opt out of sale, sharing, or targeted advertising may have a shorter legal deadline. See [Do Not Sell or Share My Personal Information](/cookies/#do-not-sell-or-share).
+
+### Appeals
+
+If we deny your request, we will tell you why. To appeal, email [privacy@chapmandigital.com](mailto:privacy@chapmandigital.com) with the subject "Privacy Appeal" within [CONFIRM: days] after our decision. Tell us what you asked for and why you disagree.
+
+We will send you a written decision and our reasons within [CONFIRM: days. Many state laws require 45 or 60 days]. If we deny the appeal, you can contact your state attorney general.
+
+### Authorized agents
+
+Someone else can make a request for you. The agent should email [privacy@chapmandigital.com](mailto:privacy@chapmandigital.com) with:
+
+- Your name and the email address on your account.
+- The request they are making.
+- Your signed permission, or a valid power of attorney.
+
+We may ask you to verify your identity or confirm the permission with us directly. We may deny a request if the agent cannot show they are authorized.
+
 We will not discriminate against you for exercising your applicable privacy rights.
 
 ## 9. Adult eligibility and sensitive information
 
 CD-AI is for individuals age 18 or older. Individuals under 18 may not use the service. Contact us if you believe an account or content has been submitted contrary to this age restriction.
+
+### Where CD-AI is available
+
+{/* COUNSEL AND ENGINEERING: A statement alone may not keep CD-AI outside the GDPR. Article 3(2) looks at whether a business offers
+    services to people in the EU or monitors their behavior there. Consider blocking signups and access from these places, and
+    tracking there, and decide what to do with any existing accounts. */}
+
+We do not offer CD-AI to people in the EEA or the United Kingdom, and we do not direct it to them. We did not write this policy to meet the General Data Protection Regulation (GDPR) or the UK GDPR, and it does not describe rights under those laws.
+
+If we learn that someone is using CD-AI from one of these places, we may close the account and delete its content. The limits in Section 7 on backups, external services, and trained models also apply. [CONFIRM: how we block or detect use from these places, and what happens to existing accounts]
+
+If you are in one of these places and believe we have your personal information, email [privacy@chapmandigital.com](mailto:privacy@chapmandigital.com).
+
+### Accounts of people under 18
+
+If we learn that an account belongs to someone under 18, we will close it and delete the account and its content. We will start when we discover it and finish within [CONFIRM: days]. We may keep limited information where the law requires it. The limits in Section 7 on backups, external services, and trained models also apply.
+
+To report an account, email [privacy@chapmandigital.com](mailto:privacy@chapmandigital.com). A parent or guardian can also ask us to delete the account.
+
+### Sensitive information
+
+We do not ask for sensitive personal information, except the email address and password you use to sign in. Some state laws treat sign-in details as sensitive. We use them to run and protect your account.
+
+Chats and files can contain sensitive information if you choose to include it. We handle it like your other content, including the uses described in Section 2. [CONFIRM: we do not use sensitive information to infer characteristics about people]
+
+Section 8 explains how to ask us to limit certain uses of sensitive personal information.
 
 Avoid submitting passwords, authentication secrets, payment credentials, or other highly sensitive information through chats or uploads. Consider the administrator access, third-party processing, our own model training, external provider training, sharing, and tracking described in this policy before submitting confidential information.
 
@@ -202,12 +336,10 @@ Your use of CD-AI is governed by the [CD-AI Terms of Service](/terms/), includin
 
 ## 13. Contact
 
-**Chapman Digital LLC**  
-500 Grossman Dr # 1198  
-Braintree, MA 02184, USA
+<ContactBlock />
 
-**Application:** [https://chapmandigital.ai](https://chapmandigital.ai)  
-**Company website:** [https://chapmandigital.com](https://chapmandigital.com)  
-**Privacy requests:** [privacy@chapmandigital.com](mailto:privacy@chapmandigital.com)  
-**Support:** [support@chapmandigital.com](mailto:support@chapmandigital.com)  
-**Legal notices:** [legal@chapmandigital.com](mailto:legal@chapmandigital.com)
+## Version history
+
+- **December 31, 2026:** Added the Notice at Collection, retention and deletion timelines, security incident and vulnerability reporting commitments, response times, appeals, authorized agents, the sensitive information statement, the process for accounts of people under 18, and where CD-AI is available. Takes effect [CONFIRM: effective date, after any required notice].
+- **November 11, 2026:** Published an updated version on this site. Effective December 11, 2026. [CONFIRM: whether the November 16, 2026 edit, which moved this date to November 16, was ever live]
+- **October 27, 2026:** Original version took effect.

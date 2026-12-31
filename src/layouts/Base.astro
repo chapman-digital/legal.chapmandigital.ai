@@ -1,6 +1,6 @@
 ---
 import "../styles/site.css";
-import { SITE } from "../config";
+import { DO_NOT_SELL, DOCUMENTS, SITE } from "../config";
 
 interface Props {
   title: string;
@@ -61,10 +61,11 @@ const jsonLd = {
     </main>
     <footer class="site-footer">
       <div class="container site-footer__inner">
-        <p>&copy; {new Date().getFullYear()} {SITE.legalName} &middot; 500 Grossman Dr # 1198, Braintree, MA 02184, USA</p>
+        <p>&copy; {new Date().getFullYear()} {SITE.legalName} &middot; {SITE.address.join(", ")}</p>
         <nav aria-label="Footer">
-          <a href="/terms/">CD-AI Terms</a>
-          <a href="/privacy/">CD-AI Privacy</a>
+          <a href="/">CD-AI Legal home</a>
+          {DOCUMENTS.map((doc) => <a href={doc.href}>{doc.label}</a>)}
+          <a href={DO_NOT_SELL.href}>{DO_NOT_SELL.label}</a>
           <a href={SITE.companyLegal}>Chapman Digital legal &amp; policies</a>
           <a href={SITE.company}>chapmandigital.com</a>
         </nav>
